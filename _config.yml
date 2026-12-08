@@ -18,12 +18,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Zeph's Awesome Lanna Kingdom site
+title: Welcome to the Lanna Kingdom
 email: zephnorrish@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Once a powerful and independent kingdom that existed in what is now Northern Thailand from the 13th to 18th centuries. Literal meaning - Lanna (ล้านนา) translates in Thai to "a million rice fields", symbolising the fertile agricultural land of the region—“ล้าน” (lan) = million, and “นา” (na) = rice field.
+  Historical significance - Established in the 13th century by King Mangrai, Lanna grew into a powerful, Indianised state influenced by Burmese, Khmer, Sukhothai, and Sri Lankan Buddhist art. Chiang Mai was founded as its major capital in 1296.
+  Legacy - Though the kingdom was ultimately absorbed into Siam (modern Thailand) in the late 19th century, Lanna culture flourishes in today's Northern Thai customs, language (Kham Mueang), festivals, cuisine, and architecture
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://zephnorrish.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: zephnorrish
